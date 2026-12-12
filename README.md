@@ -3,7 +3,7 @@
 AI engineer · Founder of [NeoGAF](https://www.neogaf.com/) · Harvard CS<br>
 [Website](https://www.tylermalka.com/) · [LinkedIn](https://www.linkedin.com/in/tylermalka/)
 
-Building production LLM agents and harnesses. Here are three experiments you can try in your browser.
+Building production LLM agents and harnesses.
 
 #### Interactive projects
 
