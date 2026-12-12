@@ -5,7 +5,7 @@ Founder of [NeoGAF](https://www.neogaf.com/) · AI engineer · Harvard CS<br>
 
 Building production LLM agents and harnesses.
 
-#### Interactive projects
+#### Public projects
 
 <a href="https://www.tylermalka.com/clausewitz-rl/arena.html"><img src="previews/arena.jpg" width="32%" alt="Play Clausewitz-RL on a hex map of Aspern-Essling"></a>
 <a href="https://www.tylermalka.com/deeplearningexoplanets/"><img src="previews/galaxy.jpg" width="32%" alt="Explore nearby planetary systems in 3D"></a>
