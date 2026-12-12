@@ -1,6 +1,6 @@
 ### Tyler Malka
 
-AI engineer · Founder of [NeoGAF](https://www.neogaf.com/) · Harvard CS<br>
+Founder of [NeoGAF](https://www.neogaf.com/) · AI engineer · Harvard CS<br>
 [Website](https://www.tylermalka.com/) · [LinkedIn](https://www.linkedin.com/in/tylermalka/)
 
 Building production LLM agents and harnesses.
