@@ -12,10 +12,10 @@ Building production LLM agents and harnesses.
 <a href="https://www.tylermalka.com/SSASR/"><img src="previews/upscaler.jpg" width="32%" alt="Compare two ways of upscaling a windsurfer photo"></a>
 
 **[Clausewitz-RL](https://github.com/EviLore/clausewitz-rl)** · [Play the arena ↗](https://www.tylermalka.com/clausewitz-rl/arena.html)<br>
-A Napoleonic strategy game that tests how reinforcement learning agents and language models adapt to changing conditions across four campaigns.
+A Napoleonic hex wargame and benchmark for continual reinforcement learning under fog of war. It tests how well RL agents, LLMs, and vision-language models adapt across four campaigns and ten historical maps while retaining earlier skills.
 
-**[Exoplanet Explorer](https://github.com/EviLore/deeplearningexoplanets)** · [Explore 6,476 worlds ↗](https://www.tylermalka.com/deeplearningexoplanets/)<br>
-Of 5,565 planets, my model’s top 111 included 68 of 70 flagged as potentially habitable. Change a planet’s properties to see how its score shifts.
+**[Earth-like Exoplanet Identification Using Deep Learning](https://github.com/EviLore/deeplearningexoplanets)** · [3D explorer & planet simulator ↗](https://www.tylermalka.com/deeplearningexoplanets/)<br>
+A physics-informed deep learning pipeline that identifies potentially habitable planets from incomplete NASA observations. It uses orbital and stellar physics to estimate missing measurements, then ranks candidates for follow-up. Of 5,565 planets evaluated, the top 2% included 68 of the 70 that the Planetary Habitability Laboratory flagged as potentially habitable.
 
 **[SSASR](https://github.com/EviLore/SSASR)** · [Try the 4× upscaler ↗](https://www.tylermalka.com/SSASR/)<br>
-I added self-supervised attention to RCAN for 4× image super-resolution. Compare fine details, inspect attention maps, or upscale your own image.
+SSASR extends pretrained RCAN with self-supervised multi-scale and shifted-window attention for 4× image super-resolution. On 119 held-out benchmark images, it achieved statistically significant gains over RCAN in both Y-PSNR (+0.0191 dB) and Y-SSIM (+0.00092) without additional training data.
