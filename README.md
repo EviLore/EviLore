@@ -9,7 +9,6 @@ Building production LLM agents and harnesses.
 
 <a href="https://www.tylermalka.com/clausewitz-rl/arena.html"><img src="previews/arena.jpg" width="32%" alt="Play Clausewitz-RL on a hex map of Aspern-Essling"></a>
 <a href="https://www.tylermalka.com/deeplearningexoplanets/"><img src="previews/galaxy.jpg" width="32%" alt="Explore nearby planetary systems in 3D"></a>
-<a href="https://www.tylermalka.com/SSASR/"><img src="previews/upscaler.jpg" width="32%" alt="Compare two ways of upscaling a windsurfer photo"></a>
 
 **[Clausewitz-RL](https://github.com/EviLore/clausewitz-rl)** · [Play the arena ↗](https://www.tylermalka.com/clausewitz-rl/arena.html)<br>
 A Napoleonic hex wargame and benchmark for continual reinforcement learning under fog of war. It tests how well RL agents, LLMs, and vision-language models adapt across four campaigns and ten historical maps while retaining earlier skills.
