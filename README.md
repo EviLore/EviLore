@@ -17,5 +17,3 @@ A Napoleonic hex wargame and benchmark for continual reinforcement learning unde
 **[Earth-like Exoplanet Identification Using Deep Learning](https://github.com/EviLore/deeplearningexoplanets)** · [3D explorer & planet simulator ↗](https://www.tylermalka.com/deeplearningexoplanets/)<br>
 A physics-informed deep learning pipeline that identifies potentially habitable planets from incomplete NASA observations. It uses orbital and stellar physics to estimate missing measurements, then ranks candidates for follow-up. Of 5,565 planets evaluated, the top 2% included 68 of the 70 that the Planetary Habitability Laboratory flagged as potentially habitable.
 
-**[SSASR](https://github.com/EviLore/SSASR)** · [Try the 4× upscaler ↗](https://www.tylermalka.com/SSASR/)<br>
-SSASR extends pretrained RCAN with self-supervised multi-scale and shifted-window attention for 4× image super-resolution. On 119 held-out benchmark images, it achieved statistically significant gains over RCAN in both Y-PSNR (+0.0191 dB) and Y-SSIM (+0.00092) without additional training data.
